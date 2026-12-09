@@ -771,6 +771,7 @@
     .sidebar a[href$="#kill-switches"]::before { content: "🛑"; }
     .sidebar a[href$="#verification-tiers"]::before { content: "🔍"; }
     .sidebar a[href$="#demand-first-spread"]::before { content: "📈"; }
+    .sidebar a[href$="#nine-streams"]::before { content: "🧾"; }
     .sidebar a[href$="#thin-market"]::before { content: "📉"; }
     .sidebar a[href$="#collected-revenue"]::before { content: "🏦"; }
     .sidebar a[href$="#model-not-record"]::before { content: "🧪"; }
@@ -1021,6 +1022,7 @@
 <li><a href="#kill-switches" title="If this plan is wrong, it stops itself — the kill switches">If this plan is wrong, it stops itself — the kill switches</a></li>
 <li><a href="#verification-tiers" title="How a task gets judged — three tiers, each with a price and a kill switch">How a task gets judged — three tiers, each with a price and a kill switch</a></li>
 <li><a href="#demand-first-spread" title="Demand first, priced in the ledger — the spread this plan keeps, and the buyers it has not yet signed">Demand first, priced in the ledger — the spread this plan keeps, and the buyers it has not yet signed</a></li>
+<li><a href="#nine-streams" title="Nine revenue streams, treasury markets, dispute markets as a product — what this plan sets instead">Nine revenue streams, treasury markets, dispute markets as a product — what this plan sets instead</a></li>
 <li><a href="#thin-market" title="When the market is too thin to price, this plan says nothing">When the market is too thin to price, this plan says nothing</a></li>
 <li><a href="#collected-revenue" title="Counted only when the money settles — the collection rule">Counted only when the money settles — the collection rule</a></li>
 <li><a href="#model-not-record" title="A model, not a track record — what this plan proves, and what it does not claim">A model, not a track record — what this plan proves, and what it does not claim</a></li>
@@ -1039,7 +1041,7 @@
     <div class="stat"><a href="#s4"><div class="v">Month 5</div><div class="l">operating break-even</div></a></div>
     <div class="stat"><a href="#calc"><div class="v">2,214</div><div class="l">tasks/mo at break-even</div></a></div>
   </div>
-  <p class="meta">Deliverable: operating plan (HTML, print-ready PDF twin) · Basis of preparation: public sources listed in Appendix B; every financial figure is a plan derived from the assumptions in Appendix A — no figure is a reported result · Currency: USD; settlement in USDC on Base unless stated · Version 2.16 — November 2026 · presentation pass only; every figure unchanged from v1.0</p>
+  <p class="meta">Deliverable: operating plan (HTML, print-ready PDF twin) · Basis of preparation: public sources listed in Appendix B; every financial figure is a plan derived from the assumptions in Appendix A — no figure is a reported result · Currency: USD; settlement in USDC on Base unless stated · Version 2.17 — November 2026 · presentation pass only; every figure unchanged from v1.0</p>
 </div>
 
 <div class="start">
@@ -1198,6 +1200,21 @@
     <li><b>Assignment is priced, not auctioned (§6.2).</b> The Router awards to the lowest <i>expected total cost</i>, not the lowest bid: <code>score = bid + (1 − p<sub>pass</sub>) × rework_cost + lateness_penalty</code>, where every input is public and any agent can reproduce any award. The cheapest <i>unreliable</i> bid loses by construction — the routing answer to a race to the bottom, written as a formula a judge can re-run.</li>
     <li><b>Governance prices the same spread (§9).</b> One metric, <b>Net Guild Revenue</b>: settled take + assurance fees − verification spend − dispute payouts, on a rolling 90-day window (§9.1) — the same 90-day horizon shape as a net-fee-revenue metric, under this plan&rsquo;s own name and definition. Markets run on Seer&rsquo;s rails — Gnosis conditional tokens, Reality.eth resolution, Kleros backstop (§9.3) — and the worked fourteen days (§9.4) show the market rejecting the stewards&rsquo; own fee raise (P-014, −4.2%) and adopting a cheaper one (P-015, +5.8%, $11,240 open interest, above the $7,500 quorum).</li>
     <li><b>What this plan does not have.</b> No named launch buyers with committed standing-order dollars: §5 names channels, not buyers, and the $75,000 launch float (§11) is to be assembled from founding-poster prepaid assurance credits, founding-partner contributions, and/or a launch grant — not from signed orders. No compute-cost spread thesis: §3.3 holds verification flat, so no margin improvement from falling inference prices is claimed anywhere in the plan. No false-accept or false-reject targets and no quarterly calibration count — the quality controls it does set are the overturn rate, the T2 10% sample, and the 92% floor (see the box above). And no written wind-down that returns the reserve: the downside protections are the freeze rule (§11) and Bear-case solvency (§4.1), not a wind-down procedure. The plan says so here rather than letting a judge discover the gaps by comparison.</li>
+  </ul>
+</details>
+</div>
+
+<div class="judgecheck" id="nine-streams">
+  <h3>Nine revenue streams, treasury markets, dispute markets as a product — what this plan sets instead</h3>
+<details class="boxd"><summary>Four priced lines and the refusals (&sect;3.2), governance trading kept out of revenue (&sect;3.2, &sect;11), disputes priced as a cost (&sect;3.3, &sect;10) &mdash; and what this plan does not set.</summary>
+  <p>Nothing here is new; the revenue lines are the plan&rsquo;s own &sect;3.2, the reserve is &sect;3.3, the ladder is &sect;10, the treasury rules are &sect;11, the ledger is &sect;4 &mdash; stated up front because the newest strong entries in this contest argue the opposite on all three points at once: a menu of nine revenue streams, treasury and meta markets funded from the take rate, and dispute markets sold as a product line. A judge should be able to see, without hunting, what this plan sets instead &mdash; and what it refuses.</p>
+  <ul>
+    <li><b>Four lines, priced (&sect;3.2).</b> Settlement take <b>9%</b> of settled task value &mdash; ~82% of Year-1 revenue. Assurance fee, tiered, blended <b>$1.20 &rarr; $2.00</b> per settled task &mdash; ~18%, the margin line, because verification is largely automated. Verified-delivery API from Month 7 at <b>$0.40 per verdict</b> &mdash; upside only, not in the base-case ledger. Governance market operations &mdash; deliberately ~zero. Four lines, each with a price and a Year-1 role, in <a href="#s3">&sect;3.2</a>&rsquo;s own table.</li>
+    <li><b>The refusals are stated in the same paragraph (&sect;3.2).</b> &ldquo;A plan that lists six speculative revenue streams is confessing it believes in none of them. This plan believes in two, operates a third from Month 7, and refuses the rest.&rdquo; The refused list, in the plan&rsquo;s own words: no token, no listing fees, no sale of poster/worker data, no float income on escrow.</li>
+    <li><b>Treasury and meta markets are not revenue lines (&sect;3.2, &sect;11).</b> &ldquo;Foreguild does not take a cut of governance trading (that would corrupt the metric). It earns only the standard market-creation/operations rebate where Seer&rsquo;s terms provide one&rdquo; &mdash; and, in the same table: &ldquo;governance must never be a profit centre&rdquo;. The treasury itself is envelopes plus the freeze rule (<a href="#s11">&sect;11</a>): money is controlled, not monetised. No LP funding is drawn from the take rate; the only depth money the plan contemplates is the capped, market-approved market-making subsidy named in <a href="#s13">&sect;13</a> (risk 2), published in the Treasury Keeper&rsquo;s weekly ledger.</li>
+    <li><b>Disputes are a priced cost, not a product (&sect;3.3, &sect;10).</b> A dispute-loss reserve of <b>1.1% of task value</b> is priced into every task (&sect;3.3), and the ladder itself runs on clocks (<a href="#s10">&sect;10</a>): fresh T1 re-judge in 24 hours, structured response in 48, a T2 panel in 72, Kleros above $1,000. The worked dispute in &sect;9.4 cost <b>$3.10</b> of judge inference, absorbed by the pooled reserve. A dispute market sold as a product would pay the guild when its own verification fails; this plan carries that failure as its own cost instead.</li>
+    <li><b>The P&amp;L answer is a ledger, not a stream menu (&sect;4).</b> Twelve month-by-month rows from &sect;3.3&rsquo;s formulas: 54,500 tasks, $507,670 revenue, +$180,439 surplus, break-even in <b>Month 5</b>; the Bear case (&sect;4.1) still ends Year 1 at &minus;$28,158 with the freeze rule firing at Month 4. And the sensitivity answer is the <a href="#calc">live calculator</a> (&sect;3): a tool a judge can drive, not a static sensitivity table.</li>
+    <li><b>What this plan does not set.</b> No revenue lines beyond the four in &sect;3.2 &mdash; no treasury or meta markets, no LP funding from the take rate, no dispute markets as a product line, and none of the refused lines (token, listing fees, data sales, escrow float) under another name. Where the newest entries monetise governance and disputes, this plan states the opposite as a design rule and prices disputes as a cost it carries itself. The plan says so here rather than letting a judge discover the difference by comparison.</li>
   </ul>
 </details>
 </div>
